@@ -1,0 +1,28 @@
+body{
+    overflow-x: hidden;
+}
+nav, nav ul{
+    display: none;
+
+}
+.menu_img{
+    display: block;
+}
+header nav{
+    display: none;
+}
+
+.btn_div{
+    display: flex;
+    flex-direction: column;
+    gap:20px
+}
+.wrapper_text{
+    width: 40%;
+}
+.wrapper_text .para{
+    font-size: 14px;
+}
+.img img{
+  width: 70%;
+}
